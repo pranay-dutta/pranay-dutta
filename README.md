@@ -1,5 +1,7 @@
 # 💫 About Me:
-Hi 👋, I'm Pranay Dutta (Rick)<br>A next gen software engineer from India.<br><br>- 🌱 I’m currently working with **C++**<br><br>- 💬 Ask me about **c,html,css,js,git bash**<br><br>- 📫 How to reach me **rick15176@gmail.com**
+Hi 👋, I'm Pranay Dutta (Rick)<br>
+Lifelong Learner <br>
+A next gen software engineer from India.<br><br>- 🌱 I’m currently working with **C++**<br><br>- 💬 Ask me about **c,html,css,js,git bash**<br><br>- 📫 How to reach me **rick15176@gmail.com**
 
 
 ## 🌐 Socials:
