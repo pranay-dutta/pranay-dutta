@@ -92,7 +92,7 @@ Node.js  PostgreSQL    AWS
 
 ## GitHub Activity
 
-<p align="center">
+<p align="left">
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=pranay-dutta&hide_rank=true&hide_border=false&border_color=30363D&border_radius=10&bg_color=0D1117&title_color=7AA2F7&text_color=E6EDF3" alt="GitHub statistics for pranay-dutta">
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=pranay-dutta&layout=compact&langs_count=6&hide_border=false&border_color=30363D&border_radius=10&bg_color=0D1117&title_color=7AA2F7&text_color=E6EDF3" alt="Most used languages for pranay-dutta">
 </p>
