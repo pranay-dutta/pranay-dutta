@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Pranay Dutta (Rick), software engineer from India">
+  <img src="./header.svg" width="100%" alt="Pranay Dutta, software engineer from India">
 </p>
 
 <p align="center">
@@ -28,32 +28,50 @@ Node.js  PostgreSQL    AWS
 
 <table>
   <tr>
-    <td valign="top"><strong>Languages</strong></td>
-    <td>C · C++ · JavaScript · TypeScript · SQL</td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>Frontend</strong></td>
+    <td><strong>Languages</strong></td>
     <td>
-      React · Next.js · Vite<br>
-      HTML5 · CSS3 · Tailwind CSS · Material UI · Bootstrap<br>
-      Zustand · TanStack Query (React Query) · React Hook Form · Zod
+      <img src="https://skillicons.dev/icons?i=c,cpp,js,ts&theme=dark" height="40" alt="C, C++, JavaScript, TypeScript" title="C, C++, JavaScript, TypeScript">
+      <br>
+      <code>SQL</code>
     </td>
   </tr>
   <tr>
-    <td valign="top"><strong>Backend</strong></td>
-    <td>Node.js · Express.js · REST APIs · Prisma ORM · Authentication · JWT</td>
+    <td><strong>Frontend</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=dark" height="40" alt="React, Next.js, Vite, Tailwind CSS" title="React, Next.js, Vite, Tailwind CSS">
+      <br>
+      <img src="https://skillicons.dev/icons?i=html,css,materialui,bootstrap&theme=dark" height="40" alt="HTML5, CSS3, Material UI, Bootstrap" title="HTML5, CSS3, Material UI, Bootstrap">
+      <br>
+      <code>Zustand</code> <code>TanStack Query (React Query)</code> <code>React Hook Form</code> <code>Zod</code>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong>Databases</strong></td>
-    <td>PostgreSQL · MySQL · MongoDB</td>
+    <td><strong>Backend</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,prisma&theme=dark" height="40" alt="Node.js, Express.js, Prisma ORM" title="Node.js, Express.js, Prisma ORM">
+      <br>
+      <code>REST APIs</code> <code>Authentication</code> <code>JWT</code>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong>Cloud and infra</strong></td>
-    <td>AWS EC2 · AWS S3 · Docker · Vercel</td>
+    <td><strong>Databases</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" height="40" alt="PostgreSQL, MySQL, MongoDB" title="PostgreSQL, MySQL, MongoDB">
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong>Testing and tools</strong></td>
-    <td>Vitest · Git · Linux · npm</td>
+    <td><strong>Cloud and infra</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=aws,docker,vercel&theme=dark" height="40" alt="AWS, Docker, Vercel" title="AWS, Docker, Vercel">
+      <br>
+      <code>AWS EC2</code> <code>AWS S3</code>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Testing and tools</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=vitest,git,linux,npm&theme=dark" height="40" alt="Vitest, Git, Linux, npm" title="Vitest, Git, Linux, npm">
+    </td>
   </tr>
 </table>
 
