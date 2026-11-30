@@ -1,19 +1,79 @@
-# 💫 About Me:
-Hi 👋, I'm Pranay Dutta (Rick)<br>
-A next gen software engineer from India.<br><br>- 🌱 I’m currently working with **C++**<br><br>- 💬 Ask me about **c,html,css,js,git bash**<br><br>- 📫 How to reach me **rick15176@gmail.com**
+Pranay Dutta <sup>Rick</sup>
 
+Software Engineer · Full-Stack Development
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/profile.php?id=100009259355116) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ig_rick_ftw) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pranay-dutta-1a804b184) 
+Portfolio  ·  GitHub  ·  LinkedIn  ·  Email
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=pranay-dutta&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=pranay-dutta&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=pranay-dutta&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
----
-[![](https://visitcount.itsvg.in/api?id=rick-ftw&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:080B16,50:111C35,100:243B63&text=PRANAY%20DUTTA&fontColor=E6EDF3&fontSize=38&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%2F%20INDIA&descAlignY=62&descSize=13&animation=fadeIn" width="100%" alt="Pranay Dutta header" />
+</p>
 
+I build web applications and explore the engineering behind them.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I'm a software engineer from India interested in full-stack development, systems programming, and building reliable software. I enjoy working across the stack, from designing interfaces and developing APIs to managing databases and deploying applications.
+
+Currently focused on React, Next.js, Node.js, C++, PostgreSQL, and AWS.
+
+01 / Technology
+
+Languages
+
+C C++ JavaScript TypeScript SQL
+
+Frontend
+
+React Next.js Tailwind CSS Zustand TanStack Query React Hook Form Zod HTML5 CSS3 Material UI Bootstrap Vite
+
+Backend
+
+Node.js Express.js REST APIs Prisma JWT Authentication
+
+Databases
+
+PostgreSQL MySQL MongoDB
+
+Cloud & Infrastructure
+
+AWS EC2 AWS S3 Docker Vercel
+
+Testing & Development Tools
+
+Vitest Git Linux npm
+
+02 / Engineering Fundamentals
+Data Structures & Algorithms
+Object-Oriented Programming
+Database Management Systems
+Software Testing
+03 / Selected Work
+
+Portfolio
+
+pranay-dutta.vercel.app
+
+A collection of my work, projects, and development experience.
+
+Problem Solving
+
+LeetCode
+
+Practicing problem-solving and strengthening algorithmic thinking.
+
+04 / GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=pranay-dutta&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=C9D1D9&icon_color=7AA2F7" height="160" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranay-dutta&layout=compact&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=C9D1D9" height="160" alt="Most used languages" />
+</p>
+
+05 / Connect
+Platform	Contact
+Email	rick15176@gmail.com
+LinkedIn	Pranay Dutta
+Instagram	@ig_rick_ftw
+Facebook	Pranay Dutta
+Portfolio	pranay-dutta.vercel.app
+
+<p align="center">
+<sub>PRANAY DUTTA · RICK</sub>
+</p>
