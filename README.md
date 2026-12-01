@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.svg" width="80%" alt="Pranay Dutta, software engineer from India">
+  <img src="./header.svg" width="100%" alt="Pranay Dutta, software engineer from India">
 </p>
 
 <p align="center">
